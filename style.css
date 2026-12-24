@@ -462,21 +462,25 @@ p {
 
 /* Adaptación para celulares */
 @media (max-width: 700px) {
+    .caramelo {
+        padding: 10px;
+    }
+
     .modal-contenido {
         flex-direction: column;
         text-align: center;
-        padding: 44px 20px 24px;
-        gap: 20px;
+        padding: 36px 16px 16px;
+        gap: 12px;
     }
 
     .marco-foto.film-35mm {
-        width: 100%;
-        max-width: none;
+        width: 85%;
+        max-width: 240px;
         flex: none;
     }
 
     .marco-foto.film-35mm .imagen {
-        max-height: 240px;
+        max-height: 185px;
     }
 
     .texto-modal {
@@ -485,7 +489,19 @@ p {
         padding-right: 0;
     }
 
+    h1 {
+        font-size: 1.15rem;
+        margin: 0 0 10px;
+    }
+
+    p {
+        font-size: 1.35rem;
+        line-height: 1.2;
+    }
+
     .imagenkir {
+        width: 56px;
+        margin-top: 10px;
         align-self: center;
     }
 }
