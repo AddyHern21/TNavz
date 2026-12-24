@@ -8,7 +8,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 100dvh;
     background-image: linear-gradient(rgba(12, 10, 32, 0.55), rgba(12, 10, 32, 0.72)), url("fondo_nieve.png");
     background-size: cover;
     background-position: center;
